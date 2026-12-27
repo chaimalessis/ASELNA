@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add a name — Tunisian Archive</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/explore.css">
+  <script src="/language.js" defer></script>
+  <script src="/discover.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="identity" href="/">
+        <span><strong>Tunisian Archive</strong><small>Family name collection</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="/">Directory</a>
+        <a href="/explore">Map explorer</a>
+        <a class="nav-action" href="/discover" aria-current="page">Add a name</a>
+        <button class="language-toggle" id="language-toggle" type="button">العربية</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="explore-heading">
+      <p class="eyebrow">Archive contribution</p>
+      <h1>Add a family name</h1>
+      <p>Search Wikipedia, add source excerpts when needed, and review the Ollama draft before saving.</p>
+    </section>
+    <form id="discover-form" class="explore-search">
+      <label for="new-name">Surname to research</label>
+      <input id="new-name" type="text" minlength="2" maxlength="80" required placeholder="Enter a Tunisian surname">
+      <label for="spelling">Alternative spelling (optional)</label>
+      <input id="spelling" type="text" maxlength="80" placeholder="e.g. Lassis">
+      <p>For rare names, add a public source and a short excerpt from the original page.</p>
+      <a id="web-search" href="https://www.google.com/" target="_blank" rel="noopener noreferrer">Search the web in a new tab ↗</a>
+      <label for="source-url">Source URL (optional)</label>
+      <input id="source-url" type="url" placeholder="https://example.org/source">
+      <label for="source-text">Source excerpt (optional)</label>
+      <textarea id="source-text" rows="5" maxlength="4000" placeholder="Paste relevant text from the source page"></textarea>
+      <button type="submit" id="draft-button">Research and draft</button>
+      <p id="draft-status" aria-live="polite"></p>
+    </form>
+    <section id="draft-panel" class="info-panel" hidden>
+      <p class="eyebrow">Review before saving</p>
+      <h2 id="draft-title"></h2>
+      <p>Check every statement against its linked source. A matching name does not establish a family relationship.</p>
+      <form id="review-form">
+        <label for="draft-summary">Summary</label>
+        <input id="draft-summary" maxlength="400">
+        <h3>Claims and sources</h3>
+        <div id="draft-claims"></div>
+        <h3>Documented cities</h3>
+        <p>Select only cities explicitly supported by the sources.</p>
+        <div id="draft-cities"></div>
+        <h3>Candidate articles</h3>
+        <div id="draft-articles"></div>
+        <label><input type="checkbox" id="reviewed" required> I reviewed the claims and city associations.</label>
+        <button type="submit" id="save-button">Save to archive</button>
+        <p id="save-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

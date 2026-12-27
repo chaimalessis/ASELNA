@@ -1,0 +1,27 @@
+.explore-heading{padding:1.5rem 0 .3rem}
+.explore-heading h1{margin:.3rem 0 .5rem}
+.explore-heading p:last-child{color:var(--muted)}
+.explore-search{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:1rem 0}
+.explore-search label{display:block;font-weight:700;margin-bottom:.35rem}
+.explore-search input{width:100%;border:1px solid #aebfaf;border-radius:9px;padding:.8rem;background:white}
+#suggestions,#city-buttons{display:flex;flex-wrap:wrap;gap:.45rem}
+#suggestions:not(:empty){margin-top:.7rem}
+#suggestions button,#city-buttons button,#research,#summarize{border:1px solid #b8c9bc;background:#e8efe4;color:var(--ink);border-radius:20px;padding:.45rem .8rem;font-weight:600}
+.explore-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(290px,.8fr);gap:1.2rem;align-items:start;margin-bottom:2rem}
+.map-panel,.info-panel{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:1rem}
+.map-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:.7rem;color:var(--ink)}
+.map-heading strong{font-family:Georgia,serif;font-size:1.5rem}
+.map-heading span,.map-disclaimer{font-size:.8rem;color:var(--muted)}
+#city-buttons:not(:empty){margin-bottom:.7rem}
+#city-buttons button[aria-pressed=true]{background:var(--ink);color:white}
+#explore-map{width:100%;height:460px;border:1px solid var(--line);border-radius:10px}
+.info-panel h3{margin:1rem 0 .35rem}
+.info-panel p{font-size:.93rem;color:#495d51}
+.info-panel .claim{border-top:1px solid var(--line);padding:.6rem 0}
+#articles a{overflow-wrap:anywhere}
+#research-answer{white-space:pre-wrap}
+#discover-form button,#save-button{justify-self:start;background:var(--ink);color:white;border:0;border-radius:8px;padding:.65rem 1rem}
+#draft-claims input,#draft-claims select,#draft-summary{width:100%;padding:.6rem;border:1px solid var(--line);border-radius:7px}
+#draft-cities label{display:inline-block;padding:.3rem .6rem;font-size:.85rem}
+#draft-articles a{overflow-wrap:anywhere}
+@media(max-width:800px){.explore-layout{grid-template-columns:1fr}#explore-map{height:340px}}

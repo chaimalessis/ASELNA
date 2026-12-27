@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map Explorer — Tunisian Archive</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/explore.css">
+  <script src="/language.js" defer></script>
+  <script src="/explore.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="identity" href="/">
+        <svg class="mark" viewBox="0 0 60 40" aria-label="Tunisia">
+          <rect width="60" height="40" rx="3" fill="#e70013"/>
+          <circle cx="30" cy="20" r="13" fill="white"/>
+          <path d="M34 11a9.5 9.5 0 1 0 0 18 8 8 0 1 1 0-18Z" fill="#e70013"/>
+          <path d="m35 14 1.4 4.2h4.4l-3.6 2.6 1.4 4.2-3.6-2.6-3.6 2.6 1.4-4.2-3.6-2.6h4.4Z" fill="#e70013"/>
+        </svg>
+        <span><strong>Tunisian Archive</strong><small>Family name collection</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="/">Directory</a>
+        <a class="nav-action" href="/explore" aria-current="page">Map explorer</a>
+        <a href="/discover">Add a name</a>
+        <a href="/#ai-settings">AI settings</a>
+        <button class="language-toggle" id="language-toggle" type="button">العربية</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="explore-heading">
+      <p class="eyebrow">Geographic collection</p>
+      <h1>Map explorer</h1>
+      <p>Search a family name to explore documented city connections and public sources.</p>
+    </section>
+    <div class="explore-search">
+      <label for="name-search">Search a surname</label>
+      <input id="name-search" type="search" placeholder="Try Bourguiba, Ben Ayed or نويرة" autocomplete="off">
+      <div id="suggestions" aria-live="polite"></div>
+      <label for="region-filter">Region</label>
+      <select id="region-filter"><option value="">All Tunisia</option></select>
+    </div>
+    <details class="info-panel" id="timeline">
+      <summary>Explore the historical timeline</summary>
+      <p>Dates mentioned in archive claims. Select an entry to inspect its source.</p>
+      <div id="timeline-entries"></div>
+    </details>
+    <div class="explore-layout">
+      <section class="map-panel">
+        <div class="map-heading"><strong>Tunisia map</strong><span id="map-location">Tunisia</span></div>
+        <div id="city-buttons"></div>
+        <iframe id="explore-map" title="OpenStreetMap of Tunisia"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=7.4%2C30.1%2C11.8%2C37.8&amp;layer=mapnik"></iframe>
+        <p class="map-disclaimer">Markers show approximate city centers associated with public records. They do not establish family origins or addresses. Map data © OpenStreetMap contributors.</p>
+      </section>
+      <aside class="info-panel">
+        <div id="record-info"><p class="eyebrow">Archive record</p><h2>Choose a name</h2><p>Search above to view its documented places and sources.</p></div>
+        <div id="research-actions" hidden>
+          <h3>Public-source research</h3>
+          <p>Search Wikipedia for candidate articles, then ask local Ollama to summarize them. Name matches can be unrelated.</p>
+          <button id="research" type="button">Search public articles</button>
+          <div id="articles" aria-live="polite"></div>
+          <button id="summarize" type="button" hidden>Summarize with Ollama</button>
+          <p id="research-answer" aria-live="polite"></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

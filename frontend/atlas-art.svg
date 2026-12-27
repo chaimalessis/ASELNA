@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#acc8be"/><stop offset="1" stop-color="#e6d9b6"/></linearGradient>
+    <linearGradient id="wall" x2=".85" y2="1"><stop stop-color="#f5dfb4"/><stop offset=".55" stop-color="#e4ba80"/><stop offset="1" stop-color="#c68d5e"/></linearGradient>
+    <linearGradient id="door" x2="1" y2="1"><stop stop-color="#164b4b"/><stop offset=".6" stop-color="#28716e"/><stop offset="1" stop-color="#123f40"/></linearGradient>
+    <pattern id="tile" width="36" height="36" patternUnits="userSpaceOnUse">
+      <rect width="36" height="36" fill="#386f70"/>
+      <path d="M18 2 22 12 34 18 22 23 18 34 13 23 2 18 13 12Z" fill="#e9d8a9" stroke="#a3bcb0" stroke-width="1.3"/>
+      <path d="m18 10 8 8-8 8-8-8Z" fill="#b45d42"/><circle cx="18" cy="18" r="3" fill="#e4bb73"/>
+      <path d="M0 0 8 8M36 0 28 8M0 36 8 28M36 36 28 28" stroke="#a8c0af" stroke-width="2"/>
+    </pattern>
+    <pattern id="lattice" width="18" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 11 9 0 18 11 9 22Z" fill="none" stroke="#92b8a2" stroke-width="1.1" opacity=".7"/>
+    </pattern>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="2" r=".6" fill="#725337" opacity=".16"/><circle cx="5" cy="5" r=".5" fill="#fff5d9" opacity=".4"/>
+    </pattern>
+    <clipPath id="opening"><path d="M262 364V213c0-48 28-83 77-112 49 29 77 64 77 112v151Z"/></clipPath>
+  </defs>
+  <rect width="600" height="430" fill="url(#sky)"/>
+  <circle cx="123" cy="79" r="42" fill="#efd09a"/>
+  <circle cx="123" cy="79" r="50" fill="none" stroke="#e9cd9c" stroke-width="1.5"/>
+  <g fill="none" stroke="#f5ead1" stroke-width="2" opacity=".75">
+    <path d="M13 51h60m-44 7h58M163 42h76m-48 7h68M5 107h78"/>
+  </g>
+  <path d="M0 202 57 176 100 186 147 161 204 188 252 173 315 204V300H0Z" fill="#8ca99a"/>
+  <g stroke="#947b60" stroke-width="2">
+    <path d="M0 244v-55h31v-15h28v15h23v50Z" fill="#e3bf8c"/>
+    <path d="M53 247v-45h35v-18h27v18h25v48Z" fill="#f2d8a5"/>
+    <path d="M118 254v-57h25v-9h28v9h30v59Z" fill="#d5ad7d"/>
+    <path d="M13 188v-33h16v33M10 155h22l-11-12Z" fill="#eacb98"/>
+    <path d="M43 210h10v15H43zm49 0h10v16H92zm58 5h10v15h-10z" fill="#49807a"/>
+  </g>
+  <path d="M0 257 182 237 214 255V367L0 392Z" fill="#e8cc9a"/>
+  <path d="M0 288 186 268v64L0 354Z" fill="url(#tile)" opacity=".88"/>
+  <path d="M0 286 187 266M0 354l187-21" stroke="#b28155" stroke-width="5"/>
+  <path d="M172 55 600 19v365l-428-4Z" fill="url(#wall)" stroke="#a8794e" stroke-width="3"/>
+  <path d="m172 55 428-36v24L172 78Z" fill="#b77b50"/>
+  <path d="m172 55 428-36v7L172 63Z" fill="#f4d3a0"/>
+  <path d="M172 80 600 44v340l-428-4Z" fill="url(#grain)"/>
+  <path d="M220 364V208c0-66 39-115 119-155 80 40 119 89 119 155v156Z" fill="#b77b50"/>
+  <path d="M231 364V210c0-60 37-107 108-146 71 39 108 86 108 146v154Z" fill="#f3d4a1" stroke="#a87548" stroke-width="2"/>
+  <path d="M242 364V212c0-54 32-96 97-135 65 39 97 81 97 135v152Z" fill="url(#tile)" stroke="#986a47" stroke-width="2"/>
+  <path d="M255 364V213c0-51 30-89 84-121 54 32 84 70 84 121v151Z" fill="#e9c28a" stroke="#976e49" stroke-width="2"/>
+  <path d="M262 364V213c0-48 28-83 77-112 49 29 77 64 77 112v151Z" fill="url(#door)" stroke="#173f3d" stroke-width="4"/>
+  <g clip-path="url(#opening)">
+    <path d="M269 360V218c0-42 25-73 70-101 45 28 70 59 70 101v142Z" fill="none" stroke="#79a597" stroke-width="3"/>
+    <path d="M277 230V211c0-32 24-60 62-84 38 24 62 52 62 84v19Z" fill="url(#lattice)" stroke="#84ac9c" stroke-width="2"/>
+    <path d="M270 230h138M339 129v232" stroke="#123f3d" stroke-width="5"/>
+    <g fill="none" stroke="#7da493" stroke-width="2">
+      <path d="M278 242h51v106h-51Zm71 0h51v106h-51Z"/>
+      <path d="m303 250 20 44-20 44-19-44Zm71 0 20 44-20 44-19-44Z"/>
+      <path d="M303 254v80m71-80v80"/>
+    </g>
+    <g fill="#d4a45d" stroke="#664d2b" stroke-width="2">
+      <circle cx="328" cy="296" r="5"/><circle cx="350" cy="296" r="5"/>
+      <path d="M328 298c-10 15 9 17 0 0m22 0c-9 15 10 17 0 0" fill="none" stroke="#dbb56c" stroke-width="3"/>
+    </g>
+  </g>
+  <g fill="url(#tile)" stroke="#ac8155" stroke-width="3">
+    <path d="M178 250h38v112h-38Z"/><path d="M463 239h137v124H463Z"/>
+  </g>
+  <path d="M463 233h137m-137 132h137M178 244h38m-38 120h38" stroke="#a77346" stroke-width="6"/>
+  <path d="M493 106h68v95h-68Z" fill="#b67f50" stroke="#a57349" stroke-width="3"/>
+  <path d="M500 194v-47c0-21 10-34 27-45 17 11 27 24 27 45v47Z" fill="#2c6663" stroke="#f1cf98" stroke-width="4"/>
+  <path d="M504 150h46v39h-46Z" fill="url(#lattice)"/>
+  <path d="M527 117v73m-26-38h52" stroke="#164844" stroke-width="3"/>
+  <path d="M0 392 172 365l47 4 236-2 145 15v48H0Z" fill="#d7b184"/>
+  <path d="M190 368h269l17 13H175Z" fill="#ebca99" stroke="#a97c52" stroke-width="2"/>
+  <path d="M175 383h302l18 13H153Z" fill="#c99a69" stroke="#a97c52" stroke-width="2"/>
+  <g stroke="#ad855f" stroke-width="1.5" opacity=".7">
+    <path d="m0 417 154-22m-63 35 117-33m29 33 28-32m84 32-15-33m133 33-56-33m157 33-91-35"/>
+  </g>
+  <rect width="600" height="430" fill="url(#grain)" opacity=".4"/>
+</svg>

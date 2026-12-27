@@ -1,0 +1,506 @@
+{
+  "version": "aslna-10-v1",
+  "records": [
+    {
+      "name": "Jlassi",
+      "arabic": "الجلاصي",
+      "aliases": [
+        "Jelassi",
+        "Jlassy",
+        "El Jlassi"
+      ],
+      "summary": "Partially documented (local attestation); etymology and ancestry unverified.",
+      "origin": "Unconfirmed. The spelling may be associated with the Tunisian tribal/family name Jlass, but a reliable linguistic derivation was not established. Do not assign a literal meaning yet.",
+      "historical_origin": "A Tunisian family name is attested in an official 1970 land-registration notice for a Jlassi individual in the Qasr Saïd / Bardo area. This establishes presence, not the family's deeper lineage.",
+      "tunisian_geographical_origin": "Documented attestation: Qasr Saïd, Bardo, Tunis Governorate (1970 notice). Other family branches may be associated with different regions; the name alone cannot establish this.",
+      "ancestral_origin": "Unknown. No reliable evidence located to identify a country or region before Tunisia.",
+      "migration_history": "Unknown. No documented migration route, date, or reason established for this surname.",
+      "sources_reliability": "Official Tunisian Gazette / JORT, 21 April 1970, land-registration notice naming Abd al-Rahman ... al-Jlassi in Qasr Saïd. Strong for local presence of one individual; not genealogical proof.",
+      "verification_status": "Partially documented (local attestation); etymology and ancestry unverified.",
+      "places": [
+        "Tunis"
+      ],
+      "claims": [
+        [
+          "history",
+          "Confirms one local attestation; not ancestry.",
+          "JORT, 21 Apr 1970, land registration notice; Jlassi individual in Qasr Saïd/Bardo",
+          "https://jort.tn/view/journal-officiel/ar/1970/021/texte-p14/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "JORT, 21 Apr 1970, land registration notice; Jlassi individual in Qasr Saïd/Bardo",
+          "kind": "Official gazette",
+          "url": "https://jort.tn/view/journal-officiel/ar/1970/021/texte-p14/",
+          "excerpt": "Confirms one local attestation; not ancestry."
+        }
+      ]
+    },
+    {
+      "name": "Chourabi",
+      "arabic": "الشورابي / شورابي (needs family confirmation)",
+      "aliases": [
+        "Chourabi",
+        "Shourabi",
+        "Chorabi",
+        "Cherabi"
+      ],
+      "summary": "Family-reported; awaiting documentary corroboration.",
+      "origin": "Unknown. Do not assume a connection to the Arabic root ش ر ب or the word شراب without family and linguistic evidence.",
+      "historical_origin": "The family-reported account supplied for this project links the Chourabi ancestors to Saïd / Upper Egypt and a later Tunisian association with Kairouan / Hajeb El Ayoun. No independent archival or scholarly source confirming this particular lineage was located in this search.",
+      "tunisian_geographical_origin": "Kairouan Governorate, especially the Hajeb El Ayoun area (family/project-reported association; requires confirmation with family records).",
+      "ancestral_origin": "Egypt, Saïd / Upper Egypt (family-reported; not independently verified).",
+      "migration_history": "A migration from Upper Egypt to Tunisia is reported by the family. Date, route, reason, and generation of arrival remain unknown.",
+      "sources_reliability": "Family information provided for the ASLNA project. No independent source located in this research pass; add oral-history interview details and any birth, marriage, waqf, land, or civil records when available.",
+      "verification_status": "Family-reported; awaiting documentary corroboration.",
+      "places": [
+        "Kairouan"
+      ],
+      "claims": [
+        [
+          "family",
+          "Needs interview metadata and independent documents.",
+          "Family-reported account supplied for ASLNA: Upper Egypt/Saïd → Kairouan/Hajeb El Ayoun",
+          ""
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Family-reported account supplied for ASLNA: Upper Egypt/Saïd → Kairouan/Hajeb El Ayoun",
+          "kind": "Family oral history",
+          "url": "",
+          "excerpt": "Needs interview metadata and independent documents."
+        }
+      ]
+    },
+    {
+      "name": "Lessis",
+      "arabic": "ليسيس (provisional; confirm original family spelling)",
+      "aliases": [
+        "Lessis",
+        "Lessiss",
+        "Lesis"
+      ],
+      "summary": "Unverified; family interview and civil-status documents required.",
+      "origin": "Unknown for the Tunisian family. Geneanet has a separate French/European Lessis surname entry, but that does not establish the origin of the Tunisian family or prove a shared lineage.",
+      "historical_origin": "No reliable historical record tying this specific Tunisian family to a particular origin was located. The Latin spelling alone is insufficient to infer a country or language.",
+      "tunisian_geographical_origin": "Unknown; must be supplied from family birth, marriage, residence, or civil-status records.",
+      "ancestral_origin": "Unknown. Do not infer French or European ancestry from the existence of a similarly spelled surname in Geneanet.",
+      "migration_history": "Unknown. No supported date, route, or migration reason identified.",
+      "sources_reliability": "Geneanet surname index for LESSIS (use only as a spelling lead, not as evidence for this Tunisian lineage): https://www.geneanet.org/genealogie/lessis/LESSIS",
+      "verification_status": "Unverified; family interview and civil-status documents required.",
+      "places": [],
+      "claims": [
+        [
+          "history",
+          "Only a spelling lead; not evidence for Tunisian lineage.",
+          "Geneanet LESSIS surname index",
+          "https://www.geneanet.org/genealogie/lessis/LESSIS"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Geneanet LESSIS surname index",
+          "kind": "Genealogy index",
+          "url": "https://www.geneanet.org/genealogie/lessis/LESSIS",
+          "excerpt": "Only a spelling lead; not evidence for Tunisian lineage."
+        }
+      ]
+    },
+    {
+      "name": "Bourguiba",
+      "arabic": "بورقيبة",
+      "aliases": [
+        "Bourguiba",
+        "Burguiba",
+        "Borguiba"
+      ],
+      "summary": "Strongly supported for Habib Bourguiba's specific lineage; do not generalize to every person named Bourguiba.",
+      "origin": "Uncertain. Several popular explanations exist, including a proposed Albanian/Balkan interpretation, but the evidence is disputed. No single meaning should be published as established.",
+      "historical_origin": "For the lineage of Habib Bourguiba, academic and biographical sources describe the family as Libyan in origin and associated with Misrata before settlement in Monastir. Some secondary accounts give a migration around the late 18th / early 19th century; the exact date and deeper ancestry are debated.",
+      "tunisian_geographical_origin": "Monastir, especially the neighbourhood known as Houmet Trabelsia / the Tripolitanians' quarter, for the well-known Bourguiba lineage.",
+      "ancestral_origin": "Misrata, Tripolitania, Libya is the strongest recurring account for Habib Bourguiba's family. Some narratives speculate about earlier Ottoman/Balkan origins, but these are not settled.",
+      "migration_history": "The family is commonly reported to have moved by sea from Misrata to the Tunisian Sahel and settled in Monastir. A precise date (sometimes reported as 1795) should be treated as a secondary-source claim pending primary archival confirmation.",
+      "sources_reliability": "Oxford Bibliographies (Jacob Abadi, 2017) describes Habib Bourguiba as born in Monastir to a family of Libyan origin: https://academic.oup.com/reference/62361/reference-article-abstract/554573257 ; Salem Labiadh, article published in a 2003 Tamimi research volume, gives a detailed Misrata-to-Monastir account: https://salemlabiadh.blogspot.com/2009/04/2003.html ; official biography confirms Monastir birthplace: https://www.habib-bourguiba.org/bio",
+      "verification_status": "Strongly supported for Habib Bourguiba's specific lineage; do not generalize to every person named Bourguiba.",
+      "places": [
+        "Monastir"
+      ],
+      "claims": [
+        [
+          "history",
+          "Supports Libyan origin for Habib Bourguiba's family.",
+          "Jacob Abadi, Oxford Bibliographies, Habib Bourguiba (2017)",
+          "https://academic.oup.com/reference/62361/reference-article-abstract/554573257"
+        ],
+        [
+          "history",
+          "Detailed Misrata–Monastir narrative; dates should be checked against primary records.",
+          "Salem Labiadh, discussion of Bourguiba's identity and Libyan roots, in a 2003 Tamimi research volume",
+          "https://salemlabiadh.blogspot.com/2009/04/2003.html"
+        ],
+        [
+          "history",
+          "Confirms Monastir birthplace.",
+          "Official Habib Bourguiba biography",
+          "https://www.habib-bourguiba.org/bio"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Jacob Abadi, Oxford Bibliographies, Habib Bourguiba (2017)",
+          "kind": "Academic reference",
+          "url": "https://academic.oup.com/reference/62361/reference-article-abstract/554573257",
+          "excerpt": "Supports Libyan origin for Habib Bourguiba's family."
+        },
+        {
+          "title": "Salem Labiadh, discussion of Bourguiba's identity and Libyan roots, in a 2003 Tamimi research volume",
+          "kind": "Research article / scholarly discussion",
+          "url": "https://salemlabiadh.blogspot.com/2009/04/2003.html",
+          "excerpt": "Detailed Misrata–Monastir narrative; dates should be checked against primary records."
+        },
+        {
+          "title": "Official Habib Bourguiba biography",
+          "kind": "Institutional biography",
+          "url": "https://www.habib-bourguiba.org/bio",
+          "excerpt": "Confirms Monastir birthplace."
+        }
+      ]
+    },
+    {
+      "name": "Ben Massaoud",
+      "arabic": "بن مسعود",
+      "aliases": [
+        "Ben Masoud",
+        "Ben Messaoud",
+        "Ben Massoud",
+        "Ben Mas'oud"
+      ],
+      "summary": "Documented surname occurrences; ancestry of the user's/intended branch remains unverified.",
+      "origin": "Arabic patronymic: literally 'son/descendant of Masoud' (بن مسعود). Masoud / مسعود is an Arabic personal name commonly understood as 'fortunate' or 'happy'. This explains the name structure, not a unique family genealogy.",
+      "historical_origin": "The surname/patronymic appears in Tunisian official records. A 1968 land notice identifies the Ben Masoud al-Abbasi family in the Hajeb El Ayoun area of Kairouan. Another official record documents a person named Ben Massoud in Tunis. These records show different individuals/branches, not necessarily one shared family.",
+      "tunisian_geographical_origin": "Hajeb El Ayoun, Kairouan Governorate (specific Ben Masoud al-Abbasi family in a 1968 land notice). Other Ben Masoud bearers are recorded elsewhere, including Tunis.",
+      "ancestral_origin": "Unknown. The patronymic is widespread across Arabic-speaking regions and does not identify a country of origin.",
+      "migration_history": "Unknown for the Hajeb El Ayoun family. No reliable migration route or date established.",
+      "sources_reliability": "JORT, 1968, official land notice concerning Mohamed bin Belkacem bin Ahmed bin Masoud al-Abbasi and land in Hajeb El Ayoun, Kairouan: https://jort.tn/view/journal-officiel/ar/1968/010/texte-p18/ ; JORT 1965 surname list also includes Ben Massoud entries: https://jort.tn/view/journal-officiel/ar/1965/047/texte-p2/ ; France 24 documents a distinct historical case involving the name Abdou Ben Massoud: https://webdoc.france24.com/tunisia-slave-atig-name-society-family-name-change-obstacles/chapitre-2.html",
+      "verification_status": "Documented surname occurrences; ancestry of the user's/intended branch remains unverified.",
+      "places": [
+        "Kairouan",
+        "Tunis"
+      ],
+      "claims": [
+        [
+          "history",
+          "Strong local attestation for a named family/person.",
+          "JORT 1968 land notice, Ben Masoud al-Abbasi land in Hajeb El Ayoun, Kairouan",
+          "https://jort.tn/view/journal-officiel/ar/1968/010/texte-p18/"
+        ],
+        [
+          "history",
+          "Documents one distinct Abdou Ben Massoud case; do not generalize.",
+          "France 24, 'Descendants of the freed people in Tunisia'",
+          "https://webdoc.france24.com/tunisia-slave-atig-name-society-family-name-change-obstacles/chapitre-2.html"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "JORT 1968 land notice, Ben Masoud al-Abbasi land in Hajeb El Ayoun, Kairouan",
+          "kind": "Official gazette",
+          "url": "https://jort.tn/view/journal-officiel/ar/1968/010/texte-p18/",
+          "excerpt": "Strong local attestation for a named family/person."
+        },
+        {
+          "title": "France 24, 'Descendants of the freed people in Tunisia'",
+          "kind": "Investigative documentary",
+          "url": "https://webdoc.france24.com/tunisia-slave-atig-name-society-family-name-change-obstacles/chapitre-2.html",
+          "excerpt": "Documents one distinct Abdou Ben Massoud case; do not generalize."
+        }
+      ]
+    },
+    {
+      "name": "Trabelsi",
+      "arabic": "الطرابلسي",
+      "aliases": [
+        "Trabelsi",
+        "Trablsi",
+        "Tarabulsi",
+        "al-Tarabulsi"
+      ],
+      "summary": "Strong geographical/linguistic meaning; multiple historical attestations; individual family ancestry still requires proof.",
+      "origin": "Arabic geographical nisba meaning 'from Tripoli' / 'Tripolitanian'. It can refer to Tripoli in Libya in Tunisian contexts, but the historical referent must be checked for each branch.",
+      "historical_origin": "The surname is historically used in Tunisia for people or families associated with Tripoli/Libya. A Libyan source notes that in Tunisia the label commonly identified migrants arriving from Libya. Tunisian official records also document individuals with the surname born in Fezzan, Libya, and multiple Tunisian localities.",
+      "tunisian_geographical_origin": "Attested in several Tunisian locations, including Sfax, Gremda, Majaz al-Bab, and the Tunis/Manouba area in different official records. It is not restricted to one Tunisian governorate.",
+      "ancestral_origin": "Tripolitania / Libya is the likely geographical reference for many Tunisian Trabelsi lineages, but not every branch can be assumed to share the same migration history.",
+      "migration_history": "Some families bearing the name likely migrated from Libya to Tunisia at different periods. The surname alone does not establish the date, route, or reason for a particular family's migration.",
+      "sources_reliability": "Al-Wasat Libya article explains the Tunisian usage of Trabelsi as a label for migrants from Libya: https://alwasat.ly/news/opinions/456631 ; JORT 1967 lists a Trabelsi born in Sakna, Fezzan, Libya: https://jort.tn/view/journal-officiel/ar/1967/019/decret-67-136/ ; JORT 1973 lists Trabelsi individuals born in Sfax and other Tunisian places: https://jort.tn/view/journal-officiel/ar/1973/024/decret-73-282/",
+      "verification_status": "Strong geographical/linguistic meaning; multiple historical attestations; individual family ancestry still requires proof.",
+      "places": [
+        "Manouba",
+        "Sfax",
+        "Tunis"
+      ],
+      "claims": [
+        [
+          "history",
+          "Explains broad Tunisian use of Trabelsi for migrants from Libya.",
+          "Al-Wasat Libya, discussion of Libyan surnames and migration labels",
+          "https://alwasat.ly/news/opinions/456631"
+        ],
+        [
+          "history",
+          "Confirms a specific Libyan-born bearer.",
+          "JORT 1967 nationality decree, Trabelsi born in Fezzan, Libya",
+          "https://jort.tn/view/journal-officiel/ar/1967/019/decret-67-136/"
+        ],
+        [
+          "history",
+          "Confirms multiple Tunisian localities; not common ancestry.",
+          "JORT 1973 nationality decree, Trabelsi bearers in Sfax and elsewhere",
+          "https://jort.tn/view/journal-officiel/ar/1973/024/decret-73-282/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Al-Wasat Libya, discussion of Libyan surnames and migration labels",
+          "kind": "Media analysis",
+          "url": "https://alwasat.ly/news/opinions/456631",
+          "excerpt": "Explains broad Tunisian use of Trabelsi for migrants from Libya."
+        },
+        {
+          "title": "JORT 1967 nationality decree, Trabelsi born in Fezzan, Libya",
+          "kind": "Official gazette",
+          "url": "https://jort.tn/view/journal-officiel/ar/1967/019/decret-67-136/",
+          "excerpt": "Confirms a specific Libyan-born bearer."
+        },
+        {
+          "title": "JORT 1973 nationality decree, Trabelsi bearers in Sfax and elsewhere",
+          "kind": "Official gazette",
+          "url": "https://jort.tn/view/journal-officiel/ar/1973/024/decret-73-282/",
+          "excerpt": "Confirms multiple Tunisian localities; not common ancestry."
+        }
+      ]
+    },
+    {
+      "name": "Ayari",
+      "arabic": "العياري",
+      "aliases": [
+        "Ayari",
+        "Ayyari",
+        "El Ayari",
+        "al-Ayari"
+      ],
+      "summary": "Documented historical tribal association for one lineage; not a universal family origin.",
+      "origin": "A Tunisian/Maghrebi family name associated in a documented historical account with the tribal name Awlad Ayar. The exact linguistic derivation of the tribal name is not established here.",
+      "historical_origin": "A historical account of resistance figure Ali Ben Ammar al-Ayari (born 1805 in Makthar) identifies him with the Dhahhara branch of the Awlad Ayar tribe. This provides a specific central-Tunisian historical association, not a universal origin for all Ayari families.",
+      "tunisian_geographical_origin": "Makthar, Siliana Governorate, and the wider central-western Tunisian area are documented in the account of Ali Ben Ammar al-Ayari. Official records also show Ayari individuals in Tunis and Ariana, indicating wider distribution.",
+      "ancestral_origin": "No foreign ancestral country established. The available account points to a local Tunisian tribal association (Awlad Ayar), rather than a proven migration from abroad.",
+      "migration_history": "No migration from another country established for the documented Awlad Ayar association. Other Ayari branches may have separate histories.",
+      "sources_reliability": "Al Chourouk, historical profile of Ali Ben Ammar al-Ayari, born in Makthar in 1805 and linked to Awlad Ayar: https://www.alchourouk.com/node/179200 ; JORT official records attest Ayari individuals in Tunis/Ariana: https://jort.tn/view/journal-officiel/ar/1965/047/texte-p2/ and https://jort.tn/view/tribunal-immobilier/ar/2009/037/",
+      "verification_status": "Documented historical tribal association for one lineage; not a universal family origin.",
+      "places": [
+        "Ariana",
+        "Siliana",
+        "Tunis"
+      ],
+      "claims": [
+        [
+          "history",
+          "Supports one central-Tunisian tribal lineage.",
+          "Al Chourouk, historical profile of Ali Ben Ammar al-Ayari (1805–1883), linked to Awlad Ayar",
+          "https://www.alchourouk.com/node/179200"
+        ],
+        [
+          "history",
+          "Confirms surname occurrences in Tunis/Ariana/Sousse contexts.",
+          "JORT 1965 and 2009 records mentioning Ayari individuals",
+          "https://jort.tn/view/journal-officiel/ar/1965/047/texte-p2/"
+        ],
+        [
+          "history",
+          "Confirms surname occurrences in Tunis/Ariana/Sousse contexts.",
+          "JORT 1965 and 2009 records mentioning Ayari individuals",
+          "https://jort.tn/view/tribunal-immobilier/ar/2009/037/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Al Chourouk, historical profile of Ali Ben Ammar al-Ayari (1805–1883), linked to Awlad Ayar",
+          "kind": "Newspaper historical profile",
+          "url": "https://www.alchourouk.com/node/179200",
+          "excerpt": "Supports one central-Tunisian tribal lineage."
+        },
+        {
+          "title": "JORT 1965 and 2009 records mentioning Ayari individuals",
+          "kind": "Official gazette / real-estate court",
+          "url": "https://jort.tn/view/journal-officiel/ar/1965/047/texte-p2/",
+          "excerpt": "Confirms surname occurrences in Tunis/Ariana/Sousse contexts."
+        },
+        {
+          "title": "JORT 1965 and 2009 records mentioning Ayari individuals",
+          "kind": "Official gazette / real-estate court",
+          "url": "https://jort.tn/view/tribunal-immobilier/ar/2009/037/",
+          "excerpt": "Confirms surname occurrences in Tunis/Ariana/Sousse contexts."
+        }
+      ]
+    },
+    {
+      "name": "Gharbi",
+      "arabic": "الغربي",
+      "aliases": [
+        "Gharbi",
+        "El Gharbi",
+        "al-Gharbi",
+        "Gharby"
+      ],
+      "summary": "Meaning is clear; Tunisian presence documented; specific ancestral origins remain unverified.",
+      "origin": "Arabic adjective/nisba meaning 'western' or 'from the west'. It is a broad directional descriptor and can have arisen independently in many places.",
+      "historical_origin": "The name occurs in Tunisian official records. A 1967 official nationality decree lists a Gharbi individual born in Ouerada in 1918; a 1967 family-name decree records a Belkacem-Gharbi family in Slimane. A secondary Tunisian family-name article proposes different possible backgrounds (including Andalusian, Maghrebi, and West African associations) for different regional branches, but these hypotheses need independent proof.",
+      "tunisian_geographical_origin": "Documented attestations include Slimane, Nabeul Governorate, and Ouerada (as written in the official record). These do not establish one exclusive origin for all Gharbi families.",
+      "ancestral_origin": "Unknown for the surname as a whole. Some branches may have distinct Andalusian, Maghrebi, or other histories, but the broad name 'al-Gharbi' cannot identify one country.",
+      "migration_history": "Unknown for the specific family. No single migration route or date can be assigned from the surname alone.",
+      "sources_reliability": "JORT 1967 family-name decree records Belkacem-Gharbi individuals in Slimane: https://www.newyorkconvention.org/media/uploads/pdf/4/6/461_portant-adh-sion-de-la-tunisie-la-convention-pour-la-reconnaissance-et-l-ex-cution-des-sentences-arbitrales-etrang-eres-arabic.pdf#page=5 ; JORT 1967 nationality decree lists a Gharbi born in Ouerada: https://jort.tn/view/journal-officiel/ar/1967/019/decret-67-136/ ; secondary family-name article: https://famillestunisiennes.wordpress.com/2023/07/09/%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A/",
+      "verification_status": "Meaning is clear; Tunisian presence documented; specific ancestral origins remain unverified.",
+      "places": [
+        "Nabeul"
+      ],
+      "claims": [
+        [
+          "history",
+          "Confirms one local branch in Slimane.",
+          "JORT 1967 family-name decree, Belkacem-Gharbi family in Slimane",
+          "https://www.newyorkconvention.org/media/uploads/pdf/4/6/461_portant-adh-sion-de-la-tunisie-la-convention-pour-la-reconnaissance-et-l-ex-cution-des-sentences-arbitrales-etrang-eres-arabic.pdf#page=5"
+        ],
+        [
+          "history",
+          "Confirms an occurrence, not the family origin.",
+          "JORT 1967 nationality decree, Gharbi individual born in Ouerada",
+          "https://jort.tn/view/journal-officiel/ar/1967/019/decret-67-136/"
+        ],
+        [
+          "history",
+          "Presents multiple origin hypotheses; low-to-medium reliability.",
+          "Familles tunisiennes, 'عائلة الغربي'",
+          "https://famillestunisiennes.wordpress.com/2023/07/09/%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "JORT 1967 family-name decree, Belkacem-Gharbi family in Slimane",
+          "kind": "Official gazette",
+          "url": "https://www.newyorkconvention.org/media/uploads/pdf/4/6/461_portant-adh-sion-de-la-tunisie-la-convention-pour-la-reconnaissance-et-l-ex-cution-des-sentences-arbitrales-etrang-eres-arabic.pdf#page=5",
+          "excerpt": "Confirms one local branch in Slimane."
+        },
+        {
+          "title": "JORT 1967 nationality decree, Gharbi individual born in Ouerada",
+          "kind": "Official gazette",
+          "url": "https://jort.tn/view/journal-officiel/ar/1967/019/decret-67-136/",
+          "excerpt": "Confirms an occurrence, not the family origin."
+        },
+        {
+          "title": "Familles tunisiennes, 'عائلة الغربي'",
+          "kind": "Secondary family-history blog",
+          "url": "https://famillestunisiennes.wordpress.com/2023/07/09/%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A/",
+          "excerpt": "Presents multiple origin hypotheses; low-to-medium reliability."
+        }
+      ]
+    },
+    {
+      "name": "Sahnoun",
+      "arabic": "سحنون",
+      "aliases": [
+        "Sahnoun",
+        "Sahnoon",
+        "Saḥnūn"
+      ],
+      "summary": "Published local-history lineage claim; needs primary genealogy/waqf/court records to confirm wider descent.",
+      "origin": "Primarily treated as an inherited personal name that became a family name. The name is associated with Imam Sahnun (Abd al-Salam ibn Sa'id al-Tanukhi); a secure lexical meaning should not be asserted without a specialist onomastic source.",
+      "historical_origin": "A Sfax local-history account traces the Sahnoun family to Imam Sahnun and identifies his wider Tanukhi family as originating in Homs, Syria. This is a specific genealogical narrative and needs primary genealogical corroboration before being treated as certain.",
+      "tunisian_geographical_origin": "Kairouan is the major historical association through Imam Sahnun, while a Sfax Sahnoun family is also attested in local-history and official records. The exact connection between every modern Sahnoun branch and the Imam is not established.",
+      "ancestral_origin": "Homs, Syria is proposed for the Tanukhi family of Imam Sahnun in the Sfax family-history account. Treat as a reported lineage, not a proven origin for every Sahnoun family.",
+      "migration_history": "The local account links the lineage to the Tanukhi family and the wider movement into Ifriqiya; it does not establish a verified migration date or route for modern Sahnoun branches.",
+      "sources_reliability": "Histoire de Sfax, article on the Jebniani and Sahnoun families: https://www.histoiredesfax.com/201508-%D8%B4%D8%AC%D8%B1%D8%A9-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%86%D9%8A%D8%A7%D9%86%D9%8A-%D9%88-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%B3%D8%AD%D9%86%D9%88%D9%86/ ; JORT 1961 records a Sahnoun individual in Sfax: https://jort.tn/view/journal-officiel/ar/1961/045/texte-p9/",
+      "verification_status": "Published local-history lineage claim; needs primary genealogy/waqf/court records to confirm wider descent.",
+      "places": [
+        "Kairouan",
+        "Sfax"
+      ],
+      "claims": [
+        [
+          "history",
+          "Contains Homs/Tanukhi lineage narrative; needs primary corroboration.",
+          "Histoire de Sfax, family tree/history of Jebniani and Sahnoun families",
+          "https://www.histoiredesfax.com/201508-%D8%B4%D8%AC%D8%B1%D8%A9-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%86%D9%8A%D8%A7%D9%86%D9%8A-%D9%88-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%B3%D8%AD%D9%86%D9%88%D9%86/"
+        ],
+        [
+          "history",
+          "Confirms a Sfax occurrence.",
+          "JORT 1961, Sahnoun individual in Sfax",
+          "https://jort.tn/view/journal-officiel/ar/1961/045/texte-p9/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Histoire de Sfax, family tree/history of Jebniani and Sahnoun families",
+          "kind": "Local-history article",
+          "url": "https://www.histoiredesfax.com/201508-%D8%B4%D8%AC%D8%B1%D8%A9-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%86%D9%8A%D8%A7%D9%86%D9%8A-%D9%88-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%B3%D8%AD%D9%86%D9%88%D9%86/",
+          "excerpt": "Contains Homs/Tanukhi lineage narrative; needs primary corroboration."
+        },
+        {
+          "title": "JORT 1961, Sahnoun individual in Sfax",
+          "kind": "Official gazette",
+          "url": "https://jort.tn/view/journal-officiel/ar/1961/045/texte-p9/",
+          "excerpt": "Confirms a Sfax occurrence."
+        }
+      ]
+    },
+    {
+      "name": "Chtourou",
+      "arabic": "شطورو",
+      "aliases": [
+        "Chtourou",
+        "Chtourouh",
+        "Ch'tourou"
+      ],
+      "summary": "Tunisian Sfax presence documented; Andalusian origin is a secondary-source hypothesis, not confirmed.",
+      "origin": "Unknown. No reliable linguistic derivation established. Do not infer a meaning from similar-sounding words or surnames.",
+      "historical_origin": "A Sfax local-history article reports that the Chtourou family, like the Chtoura family, originated from the Río del Segura area south of Alicante in Spain, suggesting an Andalusian/Morisco connection. This is a secondary-source claim requiring archival corroboration. Official land records confirm Chtourou family presence in Sfax by 2000.",
+      "tunisian_geographical_origin": "Sakiet Ezzit, Sfax Governorate, is documented in a 2000 land-registration notice for Abdellatif Ben Mohamed Chtourou and family. Other Sfax local records also show the surname.",
+      "ancestral_origin": "Possible Andalusian origin: the Río del Segura area south of Alicante, Spain, as reported by a Sfax local-history source. Not independently verified for all Chtourou branches.",
+      "migration_history": "If the Andalusian account is correct, migration would be connected to the post-Reconquista / Morisco displacement period, but the source does not establish the date, route, or specific migration episode for this family. Keep the migration details unknown until archival evidence is found.",
+      "sources_reliability": "Zaher Kammoun, 'Les Andalousiens dans la ville de Sfax' (2016): https://zaherkammoun.com/2016/03/17/andaloussfax/ ; JORT / Tunisian Real Estate Court, 2000 notice names Abdellatif Ben Mohamed Chtourou and family in Sakiet Ezzit, Sfax: https://jort.tn/view/tribunal-immobilier/ar/2000/058/",
+      "verification_status": "Tunisian Sfax presence documented; Andalusian origin is a secondary-source hypothesis, not confirmed.",
+      "places": [
+        "Sfax"
+      ],
+      "claims": [
+        [
+          "history",
+          "Reports Andalusian origin hypothesis; secondary evidence.",
+          "Zaher Kammoun, 'Les Andalousiens dans la ville de Sfax' (2016)",
+          "https://zaherkammoun.com/2016/03/17/andaloussfax/"
+        ],
+        [
+          "history",
+          "Strong local attestation in Sfax.",
+          "JORT / Tunisian Real Estate Court 2000, Chtourou family in Sakiet Ezzit, Sfax",
+          "https://jort.tn/view/tribunal-immobilier/ar/2000/058/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Zaher Kammoun, 'Les Andalousiens dans la ville de Sfax' (2016)",
+          "kind": "Local-history article",
+          "url": "https://zaherkammoun.com/2016/03/17/andaloussfax/",
+          "excerpt": "Reports Andalusian origin hypothesis; secondary evidence."
+        },
+        {
+          "title": "JORT / Tunisian Real Estate Court 2000, Chtourou family in Sakiet Ezzit, Sfax",
+          "kind": "Official court notice",
+          "url": "https://jort.tn/view/tribunal-immobilier/ar/2000/058/",
+          "excerpt": "Strong local attestation in Sfax."
+        }
+      ]
+    }
+  ]
+}

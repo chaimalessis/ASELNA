@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10294b">
+  <title>أصلنا — أرشيف الألقاب التونسية</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/language.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="identity" href="/">
+        <svg class="mark" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M7 37V20C7 11 15 5 22 3c7 2 15 8 15 17v17H7Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M14 37V22c0-6 4-10 8-13 4 3 8 7 8 13v15M4 40h36M22 17v19" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        <span><strong>أصلنا</strong><small>أرشيف الألقاب التونسية</small></span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="/">الرئيسية</a>
+        <a href="/explore">استكشف تونس</a>
+        <a href="#directory">اكتشف لقباً</a>
+        <a href="#game">العب وتعلّم</a>
+        <a href="/discover">أضف لقباً</a>
+        <a class="nav-action" href="#ai-settings" id="settings-link">إعدادات الذكاء الاصطناعي</a>
+        <button class="language-toggle" id="language-toggle" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <svg class="tunisia-flag" viewBox="0 0 60 40" role="img" aria-label="Flag of Tunisia">
+            <rect width="60" height="40" fill="#e70013"/>
+            <circle cx="30" cy="20" r="13" fill="white"/>
+            <path d="M34 11a9.5 9.5 0 1 0 0 18 8 8 0 1 1 0-18Z" fill="#e70013"/>
+            <path d="m35 14 1.4 4.2h4.4l-3.6 2.6 1.4 4.2-3.6-2.6-3.6 2.6 1.4-4.2-3.6-2.6h4.4Z" fill="#e70013"/>
+          </svg>
+          تراث تونس وذاكرتها
+        </p>
+        <h1 id="hero-title">اكتشف اسمك...<br><em>واكتشف جذورك</em></h1>
+        <p class="intro">رحلة في ألقاب العائلات التونسية، حكاياتها، والأماكن التي تحفظ آثارها.</p>
+        <label for="search" class="search-label">ابحث عن لقب عائلي</label>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <input id="search" type="search" placeholder="مثال: بن عياد، بورقيبة، نويرة">
+        </div>
+      </div>
+      <div class="hero-art" id="gallery">
+        <img id="gallery-image" src="/atlas-art.svg" alt="">
+        <div class="gallery-caption" hidden>
+          <div><span>اكتشف تونس</span><strong id="gallery-city"></strong>
+            <a id="gallery-credit" target="_blank" rel="noopener noreferrer">مصدر الصورة</a></div>
+          <div class="gallery-controls">
+            <button id="gallery-prev" aria-label="Previous photo">‹</button>
+            <button id="gallery-pause" aria-label="Pause slideshow">Ⅱ</button>
+            <button id="gallery-next" aria-label="Next photo">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature-grid" aria-label="استكشف الأرشيف">
+      <a class="feature-card" href="/explore"><span class="feature-icon">⌖</span><strong>استكشف</strong><span>خريطة تونس التفاعلية وأقاليمها</span><small>اكتشف ارتباطات الألقاب بالمدن ←</small></a>
+      <a class="feature-card" href="#game"><span class="feature-icon">♟</span><strong>العب</strong><span>تحديات قصيرة من تاريخ تونس</span><small>اختبر معلوماتك واجمع النقاط ←</small></a>
+      <a class="feature-card" href="#directory"><span class="feature-icon">⌕</span><strong>اكتشف</strong><span>معاني الأسماء وسياقها التاريخي</span><small>ابحث في الأرشيف ←</small></a>
+    </section>
+    <div class="archive-bar">
+      <span><span class="bar-icon" aria-hidden="true">✳</span> أرشيف الذاكرة التونسية</span>
+      <span>الأسماء بالعربية واللاتينية</span>
+      <span class="bar-note">مصادر موثّقة لكل سجل</span>
+    </div>
+    <div class="workspace">
+      <section class="directory" id="directory">
+        <div class="section-head">
+          <div><p class="eyebrow">اكتشف حكايات الأسماء</p><h2>ألقاب من الأرشيف</h2></div>
+          <p id="count" class="count" aria-live="polite"></p>
+        </div>
+        <div class="filters" aria-label="تصفية الألقاب">
+          <button type="button" data-filter="all" aria-pressed="true">كل الألقاب</button>
+          <button type="button" data-filter="history" aria-pressed="false">التاريخ</button>
+          <button type="button" data-filter="business" aria-pressed="false">الأعمال</button>
+        </div>
+        <div id="results" class="results"></div>
+      </section>
+      <section class="profile-panel" id="profile">
+        <div id="detail" aria-live="polite"><p class="eyebrow">من سجلات الأرشيف</p><h2>حكاية لقب</h2><p>اختر لقباً لاكتشاف ما توثقه المصادر.</p></div>
+        <a class="back-link" href="#directory">↑ العودة إلى الألقاب</a>
+      </section>
+    </div>
+    <section class="game-panel" id="game">
+      <div><p class="eyebrow">ذاكرة تونس في دقائق</p><h2>تحدّي اليوم</h2>
+        <p id="quiz-question">جهّزنا لك سؤالاً قصيراً من سجلات الأرشيف.</p>
+        <div id="quiz-options" class="quiz-options"></div>
+        <p id="quiz-result" aria-live="polite"></p>
+        <button id="quiz-next" type="button">سؤال جديد</button>
+      </div>
+      <div class="game-score"><span>✦</span><strong id="quiz-score">0</strong><small>نقاطك</small></div>
+    </section>
+    <details id="ai-settings" class="settings">
+      <summary><span><span class="settings-icon" aria-hidden="true">✦</span> إعدادات المساعد الذكي</span><span class="expand-icon" aria-hidden="true">+</span></summary>
+      <div class="settings-body">
+        <p id="ai-status" class="status" aria-live="polite">جارٍ تحميل إعدادات المساعد…</p>
+        <div class="settings-grid">
+          <div class="setting-card">
+            <h3>الذكاء الاصطناعي المحلي</h3>
+            <p>شغّل نموذج Qwen3 على جهازك عبر Ollama دون رصيد API.</p>
+            <button id="local-connect" type="button">تشغيل المساعد المحلي</button>
+            <p id="local-result" aria-live="polite"></p>
+          </div>
+          <div class="setting-card">
+            <h3>OpenAI API</h3>
+            <p>ربط مفتاح API يتطلب توفر رصيد.</p>
+            <form id="connect-form">
+              <label for="api-key">مفتاح API الخاص</label>
+              <input id="api-key" type="password" autocomplete="off" placeholder="أدخل المفتاح" required>
+              <button type="submit">تحقق واتصل</button>
+              <p id="connect-result" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </details>
+    <footer>
+      <strong>أصلنا</strong>
+      <p>تشير المدن إلى أشخاص موثقين في المصادر. تشابه الألقاب لا يثبت قرابة عائلية.</p>
+    </footer>
+  </main>
+</body>
+</html>

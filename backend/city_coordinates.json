@@ -1,0 +1,52 @@
+{
+  "Tunis": {
+    "lat": 36.80638889,
+    "lon": 10.18166667,
+    "source": "https://en.wikipedia.org/wiki/Tunis"
+  },
+  "Monastir": {
+    "lat": 35.76944444,
+    "lon": 10.81944444,
+    "source": "https://en.wikipedia.org/wiki/Monastir%2C_Tunisia"
+  },
+  "Tozeur": {
+    "lat": 33.91666667,
+    "lon": 8.13333333,
+    "source": "https://en.wikipedia.org/wiki/Tozeur"
+  },
+  "Kairouan": {
+    "lat": 35.67722222,
+    "lon": 10.10083333,
+    "source": "https://en.wikipedia.org/wiki/Kairouan"
+  },
+  "Bizerte": {
+    "lat": 37.27777778,
+    "lon": 9.86388889,
+    "source": "https://en.wikipedia.org/wiki/Bizerte"
+  },
+  "Béja": {
+    "lat": 36.73333333,
+    "lon": 9.18333333,
+    "source": "https://en.wikipedia.org/wiki/B%C3%A9ja"
+  },
+  "Gabès": {
+    "lat": 33.88333333,
+    "lon": 10.11666667,
+    "source": "https://en.wikipedia.org/wiki/Gab%C3%A8s"
+  },
+  "Mahdia": {
+    "lat": 35.5,
+    "lon": 11.06666667,
+    "source": "https://en.wikipedia.org/wiki/Mahdia"
+  },
+  "Sousse": {
+    "lat": 35.83333333,
+    "lon": 10.63333333,
+    "source": "https://en.wikipedia.org/wiki/Sousse"
+  },
+  "Tataouine": {
+    "lat": 32.93055556,
+    "lon": 10.45,
+    "source": "https://en.wikipedia.org/wiki/Tataouine"
+  }
+}
